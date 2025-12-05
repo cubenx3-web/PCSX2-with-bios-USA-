@@ -1,0 +1,94 @@
+[    0.1728] Couldn't find translation for system language en-GB, using en-US instead
+[    0.1892] Loaded translation file for language en-US
+[    0.2187] PCSX2 v2.4.0
+[    0.2187] Savestate version: 0x9a540000
+[    0.2187] 
+[    0.2188] 
+[    0.2188] Host Machine Init:
+[    0.2188]   Operating System = Microsoft Windows 10+
+[    0.2189]   Available RAM    = 8140 MB (7.95 GB)
+[    0.2189]   Physical RAM     = 15681 MB (15.31 GB)
+[    0.2189] 
+[    0.2189]   Processor        = AMD Ryzen 5 PRO 5650U with
+[    0.2189]   Core Count       = 6 cores
+[    0.2189]   Thread Count     = 12 threads
+[    0.2190]   Cluster Count    = 1 clusters
+[    0.2207]   Power Profile    = 'Balanced'
+[    0.2207]   Power States (min/max)
+[    0.2207]     AC             = 80% / 100%
+[    0.2209]     Battery        = 5% / 100%
+[    0.2209] 
+[    0.2209] CPU Extensions Detected:
+[    0.2209]   AVX AVX2
+[    0.2209] 
+[    0.2209] Graphics Adapters Detected:
+[    0.2434]   GPU              = AMD Radeon(TM) Graphics
+[    0.2434]   Driver Version   = 31.0.21923.3003
+[    0.2434] 
+[    0.2439]   GPU              = Microsoft Basic Render Driver
+[    0.2439]   Driver Version   = 10.0.26100.7019
+[    0.2439] 
+[    0.2460] SDLInputSource: Using Controller DB from resources.
+[    0.3908] SDLInputSource: 850 gamepad mappings are loaded.
+[    0.3936] Missing top level window, cannot add DInput devices.
+[    0.3936] (InputManager) Source 'DInput' failed to initialize.
+[  164.9128] Applying settings...
+[  164.9133] Loaded translation file for language en-US
+[  187.5097] BIOS Found: USA     v02.30(20/02/2008)  Console 20080220-175343
+[  187.5991] BIOS Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\bios\ps2 bios usa\SCPH-90001_BIOS_V18_USA_230_(NTSC)
+[  187.5992] Snapshots Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\snaps
+[  187.5992] Savestates Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\sstates
+[  187.5992] MemoryCards Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\memcards
+[  187.5992] Logs Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\logs
+[  187.5992] Cheats Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\cheats
+[  187.5992] Patches Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\patches
+[  187.5992] Covers Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\covers
+[  187.5992] Game Settings Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\gamesettings
+[  187.5992] Resources Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\resources
+[  187.5992] User Resources Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\resources
+[  187.5992] Cache Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\cache
+[  187.5992] Textures Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\textures
+[  187.5992] Input Profile Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\inputprofiles
+[  187.5992] Video Dumping Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\videos
+[  187.5992] Debugger Layouts Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\inis\debuggerlayouts
+[  187.5992] Debugger Settings Directory: C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\inis\debuggersettings
+[  192.2377] Applying settings...
+[  316.9544] SDLInputSource: Gamepad 1 inserted
+[  316.9673] SDLInputSource: Opened gamepad 1 (instance id 1, player id 0): XInput Controller
+[  316.9674] SDLInputSource: Gamepad 0 has 6 axes and 11 buttons
+[  316.9674] SDLInputSource: Rumble is supported on 'XInput Controller' via gamepad
+[  323.1685] (MapController) Map Pad1/Up to 'SDL-0/DPadUp'
+[  323.1686] (MapController) Map Pad1/Right to 'SDL-0/DPadRight'
+[  323.1686] (MapController) Map Pad1/Down to 'SDL-0/DPadDown'
+[  323.1686] (MapController) Map Pad1/Left to 'SDL-0/DPadLeft'
+[  323.1686] (MapController) Map Pad1/Triangle to 'SDL-0/FaceNorth'
+[  323.1687] (MapController) Map Pad1/Circle to 'SDL-0/FaceEast'
+[  323.1687] (MapController) Map Pad1/Cross to 'SDL-0/FaceSouth'
+[  323.1687] (MapController) Map Pad1/Square to 'SDL-0/FaceWest'
+[  323.1687] (MapController) Map Pad1/Select to 'SDL-0/Back'
+[  323.1687] (MapController) Map Pad1/Start to 'SDL-0/Start'
+[  323.1688] (MapController) Map Pad1/L1 to 'SDL-0/LeftShoulder'
+[  323.1688] (MapController) Map Pad1/L2 to 'SDL-0/+LeftTrigger'
+[  323.1688] (MapController) Map Pad1/R1 to 'SDL-0/RightShoulder'
+[  323.1688] (MapController) Map Pad1/R2 to 'SDL-0/+RightTrigger'
+[  323.1688] (MapController) Map Pad1/L3 to 'SDL-0/LeftStick'
+[  323.1688] (MapController) Map Pad1/R3 to 'SDL-0/RightStick'
+[  323.1688] (MapController) Map Pad1/Analog to 'SDL-0/Guide'
+[  323.1688] (MapController) Map Pad1/LUp to 'SDL-0/-LeftY'
+[  323.1689] (MapController) Map Pad1/LRight to 'SDL-0/+LeftX'
+[  323.1689] (MapController) Map Pad1/LDown to 'SDL-0/+LeftY'
+[  323.1689] (MapController) Map Pad1/LLeft to 'SDL-0/-LeftX'
+[  323.1689] (MapController) Map Pad1/RUp to 'SDL-0/-RightY'
+[  323.1689] (MapController) Map Pad1/RRight to 'SDL-0/+RightX'
+[  323.1689] (MapController) Map Pad1/RDown to 'SDL-0/+RightY'
+[  323.1689] (MapController) Map Pad1/RLeft to 'SDL-0/-RightX'
+[  323.1689] (MapController) Map Pad1/LargeMotor to 'SDL-0/LargeMotor'
+[  323.1689] (MapController) Map Pad1/SmallMotor to 'SDL-0/SmallMotor'
+[  323.1689] (MapController) Map Pad1/SmallMotor to 'SDL-0/SmallMotor'
+[  323.1689] (MapController) Map Pad1/LargeMotor to 'SDL-0/LargeMotor'
+[  345.4359] Scanning C:\Users\HP\Desktop\games setups\pcsx2-v2.4.0-windows-x64-Qt\games (recursively)
+[  346.0101] Current version: v2.4.0
+[  346.0102] Latest version: v2.4.0
+[  346.0102] Last checked version: 
+[  346.0102] No update needed.
+[  346.0109] (AutoUpdaterDialog) All HTTP requests done.
